@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+runs/
+.venv/
+venv/
+
+# sts_lightspeed build artifacts
+third_party/sts_lightspeed/build/
+third_party/sts_lightspeed/.rl_bindings_applied
+third_party/sts_lightspeed/bindings/rl_combat_bindings.*
+
+# IDE
+.idea/
+.vscode/
+.DS_Store

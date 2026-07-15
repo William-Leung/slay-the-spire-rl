@@ -1,0 +1,34 @@
+# Phase 0 combat defaults (Ironclad, Act 1 single-combat episodes).
+
+seed: 0
+num_episodes: 100
+ascension: 0
+player_hp: 80
+player_max_hp: 80
+floor_num: 1
+encounter: null  # null = sample from act1 pool
+
+logging:
+  backend: tensorboard  # tensorboard | wandb | none
+  log_dir: runs/random_baseline
+  project: slay-the-spire-rl
+  run_name: random_baseline
+
+encounter_pool:
+  - CULTIST
+  - JAW_WORM
+  - TWO_LOUSE
+  - SMALL_SLIMES
+  - BLUE_SLAVER
+  - GREMLIN_GANG
+  - LOOTER
+  - LARGE_SLIME
+  - LOTS_OF_SLIMES
+  - EXORDIUM_THUGS
+  - EXORDIUM_WILDLIFE
+  - RED_SLAVER
+  - THREE_LOUSE
+  - TWO_FUNGI_BEASTS
+  - GREMLIN_NOB
+  - LAGAVULIN
+  - THREE_SENTRIES
